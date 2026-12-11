@@ -1,0 +1,26 @@
+{
+  "$GMSound":"v2",
+  "%Name":"mChillinInACalculator",
+  "audioGroupId":{
+    "name":"audiogroup_music",
+    "path":"audiogroups/audiogroup_music",
+  },
+  "bitDepth":1,
+  "channelFormat":0,
+  "compression":0,
+  "compressionQuality":4,
+  "conversionMode":0,
+  "duration":300.0,
+  "exportDir":"",
+  "name":"mChillinInACalculator",
+  "parent":{
+    "name":"Music",
+    "path":"folders/Sounds/Music.yy",
+  },
+  "preload":false,
+  "resourceType":"GMSound",
+  "resourceVersion":"2.0",
+  "sampleRate":44100,
+  "soundFile":"mChillinInACalculator.wav",
+  "volume":1.0,
+}

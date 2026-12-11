@@ -1,0 +1,26 @@
+{
+  "$GMSound":"v2",
+  "%Name":"sfxCoinCollect",
+  "audioGroupId":{
+    "name":"audiogroup_default",
+    "path":"audiogroups/audiogroup_default",
+  },
+  "bitDepth":1,
+  "channelFormat":0,
+  "compression":0,
+  "compressionQuality":4,
+  "conversionMode":0,
+  "duration":0.318073,
+  "exportDir":"",
+  "name":"sfxCoinCollect",
+  "parent":{
+    "name":"Coin",
+    "path":"folders/Sounds/SFXs/Collectables/Coin.yy",
+  },
+  "preload":false,
+  "resourceType":"GMSound",
+  "resourceVersion":"2.0",
+  "sampleRate":44100,
+  "soundFile":"sfxCoinCollect.wav",
+  "volume":1.0,
+}

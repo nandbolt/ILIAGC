@@ -1,0 +1,13 @@
+{
+  "$GMScript":"v1",
+  "%Name":"scrModeFunctions",
+  "isCompatibility":false,
+  "isDnD":false,
+  "name":"scrModeFunctions",
+  "parent":{
+    "name":"Scripts",
+    "path":"folders/Scripts.yy",
+  },
+  "resourceType":"GMScript",
+  "resourceVersion":"2.0",
+}

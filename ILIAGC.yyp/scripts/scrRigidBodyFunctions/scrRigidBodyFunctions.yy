@@ -1,0 +1,13 @@
+{
+  "$GMScript":"v1",
+  "%Name":"scrRigidBodyFunctions",
+  "isCompatibility":false,
+  "isDnD":false,
+  "name":"scrRigidBodyFunctions",
+  "parent":{
+    "name":"Physics",
+    "path":"folders/Scripts/Physics.yy",
+  },
+  "resourceType":"GMScript",
+  "resourceVersion":"2.0",
+}

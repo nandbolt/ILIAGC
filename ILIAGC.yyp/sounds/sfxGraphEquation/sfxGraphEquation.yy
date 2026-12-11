@@ -1,0 +1,26 @@
+{
+  "$GMSound":"v2",
+  "%Name":"sfxGraphEquation",
+  "audioGroupId":{
+    "name":"audiogroup_default",
+    "path":"audiogroups/audiogroup_default",
+  },
+  "bitDepth":1,
+  "channelFormat":0,
+  "compression":0,
+  "compressionQuality":4,
+  "conversionMode":0,
+  "duration":0.780975,
+  "exportDir":"",
+  "name":"sfxGraphEquation",
+  "parent":{
+    "name":"Grapher",
+    "path":"folders/Sounds/SFXs/Grapher.yy",
+  },
+  "preload":false,
+  "resourceType":"GMSound",
+  "resourceVersion":"2.0",
+  "sampleRate":44100,
+  "soundFile":"sfxGraphEquation.wav",
+  "volume":1.0,
+}
